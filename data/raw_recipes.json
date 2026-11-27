@@ -4421,6 +4421,17 @@
     }
   },
   {
+    "id": "spiced-apple-crumble-oat-pot",
+    "title": "Spiced Apple Crumble Oat Pot",
+    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "method": "Spiced Apple Crumble Oat Pot The perfect on-the-go breakfast or wholesome dessert. Creamy overnight oats infused with warming cinnamon, ginger and cardamom, layered with naturally sweet apple and topped with our crunchy homemade nut and seed granola. Made with all-natural plant-based ingredients, no refined sugar and packed with fibre, healthy fats and goodness. Cooking Mode:\nCooking instructions What’s in your box Nutritional info All nutritional values are based on a per person scale. Calories Total fat Saturated fat Salt Total carbohydrate Total sugar Fibre Protein Ingredients / Allergens Raw organic agave nectar, almond butter ( almonds (99.6%), sea salt) [ almonds ], vanilla extract (vanilla pods, glycerine (palm free), water), coconut oil, white miso (water, soybeans , rice, salt) [ soy ], cinnamon, water, oats , almonds [ almonds ], pumpkin seeds, linseed, sunflower seeds, extra virgin olive oil, cardamom powder, sea salt, pecan nuts [ pecan nuts ], walnuts [ walnuts ], soy milk ( soybeans ) [ soy ], coconut yoghurt (coconut milk, coconut water, corn starch, corn fibre, potato starch, fruit pectin, vegan cultures), chia seeds, apple juice, fresh lemon juice, ginger powder. For allergens, please see ingredients in bold. Please be advised that we handle the following allergens in our kitchen: CELERY, SOYA, GLUTEN, NUTS, PEANUTS, MUSTARD, SESAME SEEDS, SULPHITES.",
+    "nutrition": {}
+  },
+  {
     "id": "spiced-aubergine-saffron-yoghurt",
     "title": "Middle Eastern Spiced Aubergine With Bulgar, Saffron Yoghurt, Toasted Almonds & Pomegranate",
     "source_url": "https://planthood.co.uk/products/spiced-aubergine-saffron-yoghurt",
@@ -5602,16 +5613,5 @@
       "fibre_g": 21.5,
       "salt_g": 2.6
     }
-  },
-  {
-    "id": "spiced-apple-crumble-oat-pot",
-    "title": "Spiced Apple Crumble Oat Pot",
-    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
-    "week_label": null,
-    "weeks": [],
-    "category": null,
-    "ingredients": [],
-    "method": "Spiced Apple Crumble Oat Pot The perfect on-the-go breakfast or wholesome dessert. Creamy overnight oats infused with warming cinnamon, ginger and cardamom, layered with naturally sweet apple and topped with our crunchy homemade nut and seed granola. Made with all-natural plant-based ingredients, no refined sugar and packed with fibre, healthy fats and goodness. Cooking Mode:\nCooking instructions What’s in your box Nutritional info All nutritional values are based on a per person scale. Calories Total fat Saturated fat Salt Total carbohydrate Total sugar Fibre Protein Ingredients / Allergens Raw organic agave nectar, almond butter ( almonds (99.6%), sea salt) [ almonds ], vanilla extract (vanilla pods, glycerine (palm free), water), coconut oil, white miso (water, soybeans , rice, salt) [ soy ], cinnamon, water, oats , almonds [ almonds ], pumpkin seeds, linseed, sunflower seeds, extra virgin olive oil, cardamom powder, sea salt, pecan nuts [ pecan nuts ], walnuts [ walnuts ], soy milk ( soybeans ) [ soy ], coconut yoghurt (coconut milk, coconut water, corn starch, corn fibre, potato starch, fruit pectin, vegan cultures), chia seeds, apple juice, fresh lemon juice, ginger powder. For allergens, please see ingredients in bold. Please be advised that we handle the following allergens in our kitchen: CELERY, SOYA, GLUTEN, NUTS, PEANUTS, MUSTARD, SESAME SEEDS, SULPHITES.",
-    "nutrition": {}
   }
 ]

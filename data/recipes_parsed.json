@@ -21001,6 +21001,28 @@
     "source_hash": "55480cb672c75b44f6fe3fec87c56d92bfbfe3010e0c872a254781ffe53ab432"
   },
   {
+    "id": "spiced-apple-crumble-oat-pot",
+    "title": "Spiced Apple Crumble Oat Pot",
+    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": null,
+      "fibre_g": null,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
+  },
+  {
     "id": "spiced-aubergine-saffron-yoghurt",
     "title": "Middle Eastern Spiced Aubergine With Bulgar, Saffron Yoghurt, Toasted Almonds & Pomegranate",
     "source_url": "https://planthood.co.uk/products/spiced-aubergine-saffron-yoghurt",
@@ -27391,27 +27413,5 @@
     "cookable": true,
     "provenance": "llm",
     "source_hash": "d4acc3e67d6a424f81e8e2a96f9f9fec2b9f71bec77e940f2013aa4c635332d5"
-  },
-  {
-    "id": "spiced-apple-crumble-oat-pot",
-    "title": "Spiced Apple Crumble Oat Pot",
-    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
-    "week_label": null,
-    "weeks": [],
-    "category": null,
-    "ingredients": [],
-    "nutrition": {
-      "calories": null,
-      "protein_g": null,
-      "fat_g": null,
-      "carbs_g": null,
-      "fibre_g": null,
-      "salt_g": null
-    },
-    "schema_version": 1,
-    "steps": [],
-    "cookable": false,
-    "provenance": "none",
-    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "total_recipes": 317,
   "failed_recipes": 0,
-  "last_updated": "2026-11-26 11:55:21",
+  "last_updated": "2026-11-27 11:47:09",
   "recipes": [
     {
       "id": "3-x-chocolate-hazelnut-snack-bar-bundle-100-raw-whole-foods",
@@ -1733,6 +1733,13 @@
       "week_label": null
     },
     {
+      "id": "spiced-apple-crumble-oat-pot",
+      "title": "Spiced Apple Crumble Oat Pot",
+      "url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
+      "scraped": true,
+      "week_label": null
+    },
+    {
       "id": "spiced-aubergine-saffron-yoghurt",
       "title": "Middle Eastern Spiced Aubergine With Bulgar, Saffron Yoghurt, Toasted Almonds & Pomegranate",
       "url": "https://planthood.co.uk/products/spiced-aubergine-saffron-yoghurt",
@@ -2212,13 +2219,6 @@
       "id": "yaki-udon-noodles-with-aubergine-savoy-cabbage-carrot-mushroom-super-seed-furikake",
       "title": "Yaki Udon Noodles With Aubergine, Savoy Cabbage, Carrot, Mushroom & Omega 3 Superseed Furikake",
       "url": "https://planthood.co.uk/products/yaki-udon-noodles-with-aubergine-savoy-cabbage-carrot-mushroom-super-seed-furikake",
-      "scraped": true,
-      "week_label": null
-    },
-    {
-      "id": "spiced-apple-crumble-oat-pot",
-      "title": "Spiced Apple Crumble Oat Pot",
-      "url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
       "scraped": true,
       "week_label": null
     }
