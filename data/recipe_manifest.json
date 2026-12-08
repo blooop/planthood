@@ -1,7 +1,7 @@
 {
-  "total_recipes": 317,
+  "total_recipes": 318,
   "failed_recipes": 0,
-  "last_updated": "2026-12-07 12:42:52",
+  "last_updated": "2026-12-08 13:57:38",
   "recipes": [
     {
       "id": "3-x-chocolate-hazelnut-snack-bar-bundle-100-raw-whole-foods",
@@ -2219,6 +2219,13 @@
       "id": "yaki-udon-noodles-with-aubergine-savoy-cabbage-carrot-mushroom-super-seed-furikake",
       "title": "Yaki Udon Noodles With Aubergine, Savoy Cabbage, Carrot, Mushroom & Omega 3 Superseed Furikake",
       "url": "https://planthood.co.uk/products/yaki-udon-noodles-with-aubergine-savoy-cabbage-carrot-mushroom-super-seed-furikake",
+      "scraped": true,
+      "week_label": null
+    },
+    {
+      "id": "momo-organic-passion-fruit-kombucha-330ml-copy",
+      "title": "Momo Organic Green Mandarin Kombucha 330ml",
+      "url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml-copy",
       "scraped": true,
       "week_label": null
     }
