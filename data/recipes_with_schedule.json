@@ -18439,6 +18439,27 @@
     "active_time_min": 0
   },
   {
+    "id": "momo-organic-passion-fruit-kombucha-330ml-copy",
+    "title": "Momo Organic Green Mandarin Kombucha 330ml",
+    "source_url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml-copy",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 20.0,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": 3.2,
+      "fibre_g": 1.0,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "momo-organic-raspberry-hibiscus-kombucha-330ml",
     "title": "Momo Organic Raspberry & Hibiscus Kombucha 330ml",
     "source_url": "https://planthood.co.uk/products/momo-organic-raspberry-hibiscus-kombucha-330ml",
@@ -33528,26 +33549,5 @@
     ],
     "total_time_min": 25,
     "active_time_min": 25
-  },
-  {
-    "id": "momo-organic-passion-fruit-kombucha-330ml-copy",
-    "title": "Momo Organic Green Mandarin Kombucha 330ml",
-    "source_url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml-copy",
-    "week_label": null,
-    "weeks": [],
-    "category": null,
-    "ingredients": [],
-    "nutrition": {
-      "calories": 20.0,
-      "protein_g": null,
-      "fat_g": null,
-      "carbs_g": 3.2,
-      "fibre_g": 1.0,
-      "salt_g": null
-    },
-    "schema_version": 1,
-    "steps": [],
-    "total_time_min": 0,
-    "active_time_min": 0
   }
 ]
