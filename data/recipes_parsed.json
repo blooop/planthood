@@ -1705,6 +1705,28 @@
     "source_hash": "55480cb672c75b44f6fe3fec87c56d92bfbfe3010e0c872a254781ffe53ab432"
   },
   {
+    "id": "butter-chickpea-curry-pie-with-garden-peas-creamy-mash-wilted-seasonal-greens",
+    "title": "Butter Chickpea Curry Pie With Garden Peas, Creamy Mash & Wilted Seasonal Greens",
+    "source_url": "https://planthood.co.uk/products/butter-chickpea-curry-pie-with-garden-peas-creamy-mash-wilted-seasonal-greens",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 853.0,
+      "protein_g": 25.9,
+      "fat_g": 32.6,
+      "carbs_g": 104.6,
+      "fibre_g": 21.1,
+      "salt_g": 2.3
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
+  },
+  {
     "id": "butterbean-caponata-with-roasted-peppers-aubergine-salsa-verde-warm-ciabatta-1",
     "title": "Butter Bean Caponata With Roasted Peppers & Aubergine, Salsa Verde & Warm Ciabatta",
     "source_url": "https://planthood.co.uk/products/butterbean-caponata-with-roasted-peppers-aubergine-salsa-verde-warm-ciabatta-1",
@@ -4617,6 +4639,100 @@
     "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
   },
   {
+    "id": "creamy-bold-bean-queen-butter-beans-with-caramelised-leeks-charred-courgettes-drizzled-with-olive-almond-pesto",
+    "title": "Creamy Bold Bean Queen Butter Beans With Caramelised Leeks, Charred Courgettes, Drizzled With Olive & Almond Pesto",
+    "source_url": "https://planthood.co.uk/products/creamy-bold-bean-queen-butter-beans-with-caramelised-leeks-charred-courgettes-drizzled-with-olive-almond-pesto",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 501.0,
+      "protein_g": 23.5,
+      "fat_g": 18.2,
+      "carbs_g": 51.9,
+      "fibre_g": 23.1,
+      "salt_g": 3.8
+    },
+    "schema_version": 1,
+    "steps": [
+      {
+        "id": "step-1",
+        "raw_text": "Take out a saucepan and a large frying pan.",
+        "label": "Gather saucepan and large frying pan",
+        "type": "prep",
+        "estimated_duration_minutes": 1,
+        "requires": [],
+        "can_overlap_with": [],
+        "equipment": [
+          "saucepan",
+          "large frying pan"
+        ],
+        "temperature_c": null,
+        "notes": "Retrieve saucepan and frying pan needed for cooking."
+      },
+      {
+        "id": "step-2",
+        "raw_text": "Finely slice the courgette into rounds approximately 5mm thick. Heat a generous drizzle of olive oil in a large frying pan and add the courgette slices in a single layer. Cook undisturbed for 3–4 minutes, then turn and continue cooking for a further 4–5 minutes until softened and charred. Season with salt and freshly ground black pepper. You may need to do this in a couple of batches, or use two pans if your pan is not large enough.",
+        "label": "Slice and char courgette in pan",
+        "type": "cook",
+        "estimated_duration_minutes": 9,
+        "requires": [
+          "step-1"
+        ],
+        "can_overlap_with": [
+          "step-3"
+        ],
+        "equipment": [
+          "knife",
+          "cutting board",
+          "large frying pan"
+        ],
+        "temperature_c": null,
+        "notes": "Cook undisturbed 3–4 mins, then turn and cook 4–5 mins (total 7–9 mins cook time midpoint 8 mins). May require working in batches."
+      },
+      {
+        "id": "step-3",
+        "raw_text": "Meanwhile, empty the caramelised leek broth and the jar of butter beans (including the water) into your saucepan and cook over a medium heat until piping hot, around 3-5 minutes. Add a splash of water if you prefer a more brothy consistency. Season to your taste with salt and plenty of pepper.",
+        "label": "Heat leek broth and butter beans",
+        "type": "cook",
+        "estimated_duration_minutes": 4,
+        "requires": [
+          "step-1"
+        ],
+        "can_overlap_with": [
+          "step-2"
+        ],
+        "equipment": [
+          "saucepan"
+        ],
+        "temperature_c": null,
+        "notes": "Cook over medium heat for 3–5 minutes (midpoint 4 minutes) until piping hot. Add water if brothy consistency is desired."
+      },
+      {
+        "id": "step-4",
+        "raw_text": "To serve, ladle the beans into two bowls. Top with the charred courgette and olive pesto . Finish with a little lemon zest and a squeeze of lemon juice . Enjoy!",
+        "label": "Plate beans and finish with garnishes",
+        "type": "finish",
+        "estimated_duration_minutes": 2,
+        "requires": [
+          "step-2",
+          "step-3"
+        ],
+        "can_overlap_with": [],
+        "equipment": [
+          "ladle",
+          "bowls"
+        ],
+        "temperature_c": null,
+        "notes": "Ladle beans into bowls, top with charred courgette, olive pesto, lemon zest, and lemon juice."
+      }
+    ],
+    "cookable": true,
+    "provenance": "llm",
+    "source_hash": "3169821e1344ab1bc5644eecc86c57e381fe70897004de299a1f5aac6289aefb"
+  },
+  {
     "id": "creamy-butter-beans-with-burnt-lemon-mustard-sauce-wilted-greens-charred-cauliflower-green-olive-salsa",
     "title": "Creamy Butter Beans With Burnt Lemon & Mustard Sauce, Wilted Greens, Charred Cauliflower & Green Olive Salsa",
     "source_url": "https://planthood.co.uk/products/creamy-butter-beans-with-burnt-lemon-mustard-sauce-wilted-greens-charred-cauliflower-green-olive-salsa",
@@ -6011,6 +6127,28 @@
       "carbs_g": 99.4,
       "fibre_g": 15.0,
       "salt_g": 2.4
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
+  },
+  {
+    "id": "creamy-squash-orzo-sage-tbc",
+    "title": "Creamy Roasted Garlic, Maple & Pecan Orzo With Butternut Squash, Cashew 'Burrata', Smoky Pine Nuts & Crispy Sage",
+    "source_url": "https://planthood.co.uk/products/creamy-squash-orzo-sage-tbc",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 673.0,
+      "protein_g": 23.5,
+      "fat_g": 21.1,
+      "carbs_g": 88.2,
+      "fibre_g": 13.9,
+      "salt_g": 2.3
     },
     "schema_version": 1,
     "steps": [],
@@ -8942,6 +9080,28 @@
     "cookable": true,
     "provenance": "llm",
     "source_hash": "34fac7454cf5322503bf51652241c649c4c72e8087b2d5b4c616b7d13cd88df7"
+  },
+  {
+    "id": "curried-coconut-udon-noodles-with-chilli-glazed-mushrooms-edamame-red-pepper-lime-sesame-coconut-chilli-dressing",
+    "title": "Curried Coconut Udon Noodles With Chilli Glazed Mushrooms, Edamame, Red Pepper, Lime & Sesame Coconut Chilli Dressing",
+    "source_url": "https://planthood.co.uk/products/curried-coconut-udon-noodles-with-chilli-glazed-mushrooms-edamame-red-pepper-lime-sesame-coconut-chilli-dressing",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 790.0,
+      "protein_g": 22.2,
+      "fat_g": 38.3,
+      "carbs_g": 83.5,
+      "fibre_g": 11.1,
+      "salt_g": 2.1
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
   },
   {
     "id": "curried-squash-udon-noodle-soup-with-crispy-coconut-chickpeas-green-kale",
@@ -14909,6 +15069,28 @@
     "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
   },
   {
+    "id": "momo-organic-passion-fruit-kombucha-330ml-copy",
+    "title": "Momo Organic Green Mandarin Kombucha 330ml",
+    "source_url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml-copy",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 20.0,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": 3.2,
+      "fibre_g": 1.0,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
+  },
+  {
     "id": "momo-organic-raspberry-hibiscus-kombucha-330ml",
     "title": "Momo Organic Raspberry & Hibiscus Kombucha 330ml",
     "source_url": "https://planthood.co.uk/products/momo-organic-raspberry-hibiscus-kombucha-330ml",
@@ -20841,6 +21023,28 @@
     "source_hash": "55480cb672c75b44f6fe3fec87c56d92bfbfe3010e0c872a254781ffe53ab432"
   },
   {
+    "id": "spiced-apple-crumble-oat-pot",
+    "title": "Spiced Apple Crumble Oat Pot",
+    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": null,
+      "fibre_g": null,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
+  },
+  {
     "id": "spiced-aubergine-saffron-yoghurt",
     "title": "Middle Eastern Spiced Aubergine With Bulgar, Saffron Yoghurt, Toasted Almonds & Pomegranate",
     "source_url": "https://planthood.co.uk/products/spiced-aubergine-saffron-yoghurt",
@@ -21768,6 +21972,50 @@
     "cookable": true,
     "provenance": "llm",
     "source_hash": "e53fe690ab101f00f8e84ed83c88848ef9c2ad45e08c530e59a058ad56c29e9a"
+  },
+  {
+    "id": "squash-hot-honey-tart-with-miso-bechamel-basil-sage-pesto-toasted-walnuts-fresh-rocket",
+    "title": "Squash & Hot 'Honey' Puff Pastry Tart With Miso Bechamel, Basil & Sage Pesto, Toasted Walnuts & Fresh Rocket",
+    "source_url": "https://planthood.co.uk/products/squash-hot-honey-tart-with-miso-bechamel-basil-sage-pesto-toasted-walnuts-fresh-rocket",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 878.0,
+      "protein_g": 21.7,
+      "fat_g": 50.0,
+      "carbs_g": 75.1,
+      "fibre_g": 13.3,
+      "salt_g": 3.0
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
+  },
+  {
+    "id": "squash-mac-cheese",
+    "title": "Butternut Squash Mac & Cheese With Cavolo Nero, Topped With Crispy Sage & A Cheesy Garlic Cashew Pangrattato",
+    "source_url": "https://planthood.co.uk/products/squash-mac-cheese",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 627.0,
+      "protein_g": 29.3,
+      "fat_g": 16.3,
+      "carbs_g": 84.1,
+      "fibre_g": 11.2,
+      "salt_g": 2.0
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
   },
   {
     "id": "sri-lankan-daal-with-crispy-courgette-corn-fritters-date-tamarind-chutney-organic-soy-yoghurt",
