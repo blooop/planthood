@@ -848,6 +848,27 @@
     "active_time_min": 23
   },
   {
+    "id": "aubergine-ricotta-involtini-over-tomato-braised-chickpeas-with-baked-mozzarella-topping",
+    "title": "Aubergine & 'Ricotta' Involtini Over Tomato Braised Chickpeas With Baked 'Mozzarella' Topping",
+    "source_url": "https://planthood.co.uk/products/aubergine-ricotta-involtini-over-tomato-braised-chickpeas-with-baked-mozzarella-topping",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 840.0,
+      "protein_g": 45.7,
+      "fat_g": 29.5,
+      "carbs_g": 76.0,
+      "fibre_g": 36.2,
+      "salt_g": 3.5
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "aubergine-unagi-donburi-bowl-with-edamame-sweet-cucumber-pickle-spring-onion-sesame-seeds",
     "title": "Aubergine 'Unagi' Donburi Bowl With Edamame, Sweet Cucumber Pickle, Spring Onion & Sesame Seeds",
     "source_url": "https://planthood.co.uk/products/aubergine-unagi-donburi-bowl-with-edamame-sweet-cucumber-pickle-spring-onion-sesame-seeds",
@@ -1443,6 +1464,27 @@
     "active_time_min": 26
   },
   {
+    "id": "bold-bean-queen-butter-bean-carbonara-with-conchiglie-smoked-tofu-guanciale-courgettes-fresh-parsley",
+    "title": "Bold Bean Queen Butter Bean Carbonara With Conchiglie, Smoked Tofu Guanciale, Courgettes & Fresh Parsley",
+    "source_url": "https://planthood.co.uk/products/bold-bean-queen-butter-bean-carbonara-with-conchiglie-smoked-tofu-guanciale-courgettes-fresh-parsley",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 759.0,
+      "protein_g": 48.7,
+      "fat_g": 23.1,
+      "carbs_g": 79.6,
+      "fibre_g": 24.2,
+      "salt_g": 4.2
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "brothy-giant-cous-cous-bowl-with-smokey-tempeh-chorizo-braised-cavolo-nero",
     "title": "Brothy Giant Couscous Bowl With Smokey Tempeh 'Chorizo', Cavolo Nero & Fresh Coriander",
     "source_url": "https://planthood.co.uk/products/brothy-giant-cous-cous-bowl-with-smokey-tempeh-chorizo-braised-cavolo-nero",
@@ -1844,6 +1886,27 @@
     "active_time_min": 25
   },
   {
+    "id": "butter-bean-french-onion-soup-with-cashew-truffle-cheese-croutons-bistrot-style-dressed-salad",
+    "title": "Butter Bean French Onion Soup, With Cashew Truffle Cheese Croutons & Bistrot-Style Dressed Salad",
+    "source_url": "https://planthood.co.uk/products/butter-bean-french-onion-soup-with-cashew-truffle-cheese-croutons-bistrot-style-dressed-salad",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 551.0,
+      "protein_g": 19.6,
+      "fat_g": 21.9,
+      "carbs_g": 66.2,
+      "fibre_g": 11.6,
+      "salt_g": 2.7
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "butter-bean-radiatori-red-pesto-pasta",
     "title": "Butter Bean & Radiatori Pasta Salad With Red Pepper Pesto, Balsamic Roasted Mediterranean Vegetables & Cashew 'Burrata'",
     "source_url": "https://planthood.co.uk/products/butter-bean-radiatori-red-pesto-pasta",
@@ -2009,6 +2072,27 @@
     ],
     "total_time_min": 27,
     "active_time_min": 13
+  },
+  {
+    "id": "butter-chickpea-curry-pie-with-garden-peas-creamy-mash-wilted-seasonal-greens",
+    "title": "Butter Chickpea Curry Pie With Garden Peas, Creamy Mash & Wilted Seasonal Greens",
+    "source_url": "https://planthood.co.uk/products/butter-chickpea-curry-pie-with-garden-peas-creamy-mash-wilted-seasonal-greens",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 853.0,
+      "protein_g": 25.9,
+      "fat_g": 32.6,
+      "carbs_g": 104.6,
+      "fibre_g": 21.1,
+      "salt_g": 2.3
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
   },
   {
     "id": "butterbean-caponata-with-roasted-peppers-aubergine-salsa-verde-warm-ciabatta-1",
@@ -3690,6 +3774,27 @@
     "active_time_min": 0
   },
   {
+    "id": "chana-masala-with-bold-bean-queen-chickpeas-chilli-mango-chutney-lime-coconut-cream-regenerative-wholewheat-roti",
+    "title": "Chana Masala With Bold Bean Queen Chickpeas, Chilli Mango Chutney, Lime Coconut Cream & Regenerative Wholewheat Roti",
+    "source_url": "https://planthood.co.uk/products/chana-masala-with-bold-bean-queen-chickpeas-chilli-mango-chutney-lime-coconut-cream-regenerative-wholewheat-roti",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 690.0,
+      "protein_g": 24.0,
+      "fat_g": 24.0,
+      "carbs_g": 96.0,
+      "fibre_g": 25.0,
+      "salt_g": 2.9
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "charred-aubergine-with-romesco-bulgar-wheat-pilaf-tahini-sauce-herby-caper-gremolata",
     "title": "Charred Aubergine With Romesco, Bulgar Wheat Pilaf, Tahini Sauce & Herby Caper Gremolata",
     "source_url": "https://planthood.co.uk/products/charred-aubergine-with-romesco-bulgar-wheat-pilaf-tahini-sauce-herby-caper-gremolata",
@@ -4568,6 +4673,27 @@
     ],
     "total_time_min": 37,
     "active_time_min": 9
+  },
+  {
+    "id": "cherry-matcha-oat-pot-200g",
+    "title": "Cherry Matcha Oat Pot (200g)",
+    "source_url": "https://planthood.co.uk/products/cherry-matcha-oat-pot-200g",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 438.0,
+      "protein_g": 11.4,
+      "fat_g": 23.9,
+      "carbs_g": 40.4,
+      "fibre_g": 8.5,
+      "salt_g": 0.3
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
   },
   {
     "id": "chickpea-tuna-sushi-bowl-with-crunchy-sesame-slaw-creamy-avocado-zingy-ginger-soy-dressing",
@@ -5522,6 +5648,144 @@
     ],
     "total_time_min": 38,
     "active_time_min": 3
+  },
+  {
+    "id": "creamy-baked-dhal-with-tamarind-glazed-sweet-potato-green-chilli-chutney-pink-onion-pickles-fresh-coriander",
+    "title": "Baked Dhal With Tamarind-Glazed Sweet Potato, Green Chilli Chutney, Pink Onion Pickles & Fresh Coriander",
+    "source_url": "https://planthood.co.uk/products/creamy-baked-dhal-with-tamarind-glazed-sweet-potato-green-chilli-chutney-pink-onion-pickles-fresh-coriander",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 699.0,
+      "protein_g": 23.1,
+      "fat_g": 23.0,
+      "carbs_g": 93.1,
+      "fibre_g": 15.9,
+      "salt_g": 2.3
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
+    "id": "creamy-bold-bean-queen-butter-beans-with-caramelised-leeks-charred-courgettes-drizzled-with-olive-almond-pesto",
+    "title": "Creamy Bold Bean Queen Butter Beans With Caramelised Leeks, Charred Courgettes, Drizzled With Olive & Almond Pesto",
+    "source_url": "https://planthood.co.uk/products/creamy-bold-bean-queen-butter-beans-with-caramelised-leeks-charred-courgettes-drizzled-with-olive-almond-pesto",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 501.0,
+      "protein_g": 23.5,
+      "fat_g": 18.2,
+      "carbs_g": 51.9,
+      "fibre_g": 23.1,
+      "salt_g": 3.8
+    },
+    "schema_version": 1,
+    "steps": [
+      {
+        "id": "step-1",
+        "raw_text": "Take out a saucepan and a large frying pan.",
+        "label": "Gather saucepan and large frying pan",
+        "type": "prep",
+        "duration_min": 1,
+        "start_min": 0,
+        "end_min": 1,
+        "requires": [],
+        "can_overlap_with": [],
+        "equipment": [
+          "saucepan",
+          "large frying pan"
+        ],
+        "temperature_c": null,
+        "notes": "Retrieve saucepan and frying pan needed for cooking.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 0,
+        "latest_end_min": 1
+      },
+      {
+        "id": "step-2",
+        "raw_text": "Finely slice the courgette into rounds approximately 5mm thick. Heat a generous drizzle of olive oil in a large frying pan and add the courgette slices in a single layer. Cook undisturbed for 3–4 minutes, then turn and continue cooking for a further 4–5 minutes until softened and charred. Season with salt and freshly ground black pepper. You may need to do this in a couple of batches, or use two pans if your pan is not large enough.",
+        "label": "Slice and char courgette in pan",
+        "type": "cook",
+        "duration_min": 9,
+        "start_min": 1,
+        "end_min": 10,
+        "requires": [
+          "step-1"
+        ],
+        "can_overlap_with": [
+          "step-3"
+        ],
+        "equipment": [
+          "knife",
+          "cutting board",
+          "large frying pan"
+        ],
+        "temperature_c": null,
+        "notes": "Cook undisturbed 3–4 mins, then turn and cook 4–5 mins (total 7–9 mins cook time midpoint 8 mins). May require working in batches.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 1,
+        "latest_end_min": 10
+      },
+      {
+        "id": "step-3",
+        "raw_text": "Meanwhile, empty the caramelised leek broth and the jar of butter beans (including the water) into your saucepan and cook over a medium heat until piping hot, around 3-5 minutes. Add a splash of water if you prefer a more brothy consistency. Season to your taste with salt and plenty of pepper.",
+        "label": "Heat leek broth and butter beans",
+        "type": "cook",
+        "duration_min": 4,
+        "start_min": 1,
+        "end_min": 5,
+        "requires": [
+          "step-1"
+        ],
+        "can_overlap_with": [
+          "step-2"
+        ],
+        "equipment": [
+          "saucepan"
+        ],
+        "temperature_c": null,
+        "notes": "Cook over medium heat for 3–5 minutes (midpoint 4 minutes) until piping hot. Add water if brothy consistency is desired.",
+        "is_critical": false,
+        "slack_min": 5,
+        "latest_start_min": 6,
+        "latest_end_min": 10
+      },
+      {
+        "id": "step-4",
+        "raw_text": "To serve, ladle the beans into two bowls. Top with the charred courgette and olive pesto . Finish with a little lemon zest and a squeeze of lemon juice . Enjoy!",
+        "label": "Plate beans and finish with garnishes",
+        "type": "finish",
+        "duration_min": 2,
+        "start_min": 10,
+        "end_min": 12,
+        "requires": [
+          "step-2",
+          "step-3"
+        ],
+        "can_overlap_with": [],
+        "equipment": [
+          "ladle",
+          "bowls"
+        ],
+        "temperature_c": null,
+        "notes": "Ladle beans into bowls, top with charred courgette, olive pesto, lemon zest, and lemon juice.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 10,
+        "latest_end_min": 12
+      }
+    ],
+    "total_time_min": 12,
+    "active_time_min": 12
   },
   {
     "id": "creamy-butter-beans-with-burnt-lemon-mustard-sauce-wilted-greens-charred-cauliflower-green-olive-salsa",
@@ -7205,6 +7469,27 @@
     "active_time_min": 17
   },
   {
+    "id": "creamy-spicy-ramen-with-udon-noodles-teriyaki-glazed-shiitake-mushrooms-edamame-pak-choi-sesame",
+    "title": "Creamy Spicy Ramen With Udon Noodles, Teriyaki Glazed Shiitake Mushrooms, Edamame, Pak Choi & Sesame",
+    "source_url": "https://planthood.co.uk/products/creamy-spicy-ramen-with-udon-noodles-teriyaki-glazed-shiitake-mushrooms-edamame-pak-choi-sesame",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 626.0,
+      "protein_g": 29.1,
+      "fat_g": 17.6,
+      "carbs_g": 88.2,
+      "fibre_g": 11.2,
+      "salt_g": 4.7
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "creamy-squash-bucatini-with-wilted-cavolo-nero-crispy-tempeh-pancetta",
     "title": "High Protein Creamy Squash Bucatini With Wilted Cavolo Nero & Crispy Tempeh 'Pancetta'",
     "source_url": "https://planthood.co.uk/products/creamy-squash-bucatini-with-wilted-cavolo-nero-crispy-tempeh-pancetta",
@@ -7219,6 +7504,27 @@
       "carbs_g": 99.4,
       "fibre_g": 15.0,
       "salt_g": 2.4
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
+    "id": "creamy-squash-orzo-sage-tbc",
+    "title": "Creamy Roasted Garlic, Maple & Pecan Orzo With Butternut Squash, Cashew 'Burrata', Smoky Pine Nuts & Crispy Sage",
+    "source_url": "https://planthood.co.uk/products/creamy-squash-orzo-sage-tbc",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 673.0,
+      "protein_g": 23.5,
+      "fat_g": 21.1,
+      "carbs_g": 88.2,
+      "fibre_g": 13.9,
+      "salt_g": 2.3
     },
     "schema_version": 1,
     "steps": [],
@@ -10836,6 +11142,27 @@
     "active_time_min": 0
   },
   {
+    "id": "curried-coconut-udon-noodles-with-chilli-glazed-mushrooms-edamame-red-pepper-lime-sesame-coconut-chilli-dressing",
+    "title": "Curried Coconut Udon Noodles With Chilli Glazed Mushrooms, Edamame, Red Pepper, Lime & Sesame Coconut Chilli Dressing",
+    "source_url": "https://planthood.co.uk/products/curried-coconut-udon-noodles-with-chilli-glazed-mushrooms-edamame-red-pepper-lime-sesame-coconut-chilli-dressing",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 790.0,
+      "protein_g": 22.2,
+      "fat_g": 38.3,
+      "carbs_g": 83.5,
+      "fibre_g": 11.1,
+      "salt_g": 2.1
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "curried-squash-udon-noodle-soup-with-crispy-coconut-chickpeas-green-kale",
     "title": "Curried Squash Noodle Soup With Rice Noodles, Crispy Coconut Chickpeas & Fresh Green Kale",
     "source_url": "https://planthood.co.uk/products/curried-squash-udon-noodle-soup-with-crispy-coconut-chickpeas-green-kale",
@@ -11813,6 +12140,27 @@
     ],
     "total_time_min": 43,
     "active_time_min": 43
+  },
+  {
+    "id": "girolle-mushroom-tagliatelli-with-creamy-roasted-garlic-miso-sauce-cavolo-nero-toasted-pine-nuts",
+    "title": "Girolle Mushroom Tagliatelli With Creamy Roasted Garlic & Miso Sauce, Cavolo Nero, Fresh Parsley & Toasted Pine Nuts",
+    "source_url": "https://planthood.co.uk/products/girolle-mushroom-tagliatelli-with-creamy-roasted-garlic-miso-sauce-cavolo-nero-toasted-pine-nuts",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": null,
+      "fibre_g": null,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
   },
   {
     "id": "glazed-tofu-with-chilli-garlic-dressing-spring-onion-crispy-shallots-charred-broccoli-edamame-sticky-rice",
@@ -15384,6 +15732,169 @@
     "active_time_min": 23
   },
   {
+    "id": "kofte-curry-with-coconut-lime-cream-fresh-coriander-over-fluffy-wholegrain-basmati-rice",
+    "title": "25 Plant Kofte Curry With Fresh Spinach, Coconut Lime Cream & Fresh Coriander Over Fluffy Basmati Rice",
+    "source_url": "https://planthood.co.uk/products/kofte-curry-with-coconut-lime-cream-fresh-coriander-over-fluffy-wholegrain-basmati-rice",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 649.0,
+      "protein_g": 28.3,
+      "fat_g": 23.4,
+      "carbs_g": 80.2,
+      "fibre_g": 9.0,
+      "salt_g": 1.48
+    },
+    "schema_version": 1,
+    "steps": [
+      {
+        "id": "step-1",
+        "raw_text": "-",
+        "label": "Cook the Basmati rice",
+        "type": "cook",
+        "duration_min": 15,
+        "start_min": 0,
+        "end_min": 15,
+        "requires": [],
+        "can_overlap_with": [
+          "step-2",
+          "step-3",
+          "step-4"
+        ],
+        "equipment": [
+          "saucepan",
+          "lid"
+        ],
+        "temperature_c": null,
+        "notes": "Rinse rice before cooking; simmer covered until water is absorbed.",
+        "is_critical": false,
+        "slack_min": 11,
+        "latest_start_min": 11,
+        "latest_end_min": 26
+      },
+      {
+        "id": "step-2",
+        "raw_text": "-",
+        "label": "Prep aromatics and herbs",
+        "type": "prep",
+        "duration_min": 5,
+        "start_min": 0,
+        "end_min": 5,
+        "requires": [],
+        "can_overlap_with": [
+          "step-1"
+        ],
+        "equipment": [
+          "knife",
+          "cutting board"
+        ],
+        "temperature_c": null,
+        "notes": "Chop onions, garlic, ginger, and coriander; wash spinach.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 0,
+        "latest_end_min": 5
+      },
+      {
+        "id": "step-3",
+        "raw_text": "-",
+        "label": "Sear the plant kofte",
+        "type": "cook",
+        "duration_min": 8,
+        "start_min": 5,
+        "end_min": 13,
+        "requires": [
+          "step-2"
+        ],
+        "can_overlap_with": [
+          "step-1"
+        ],
+        "equipment": [
+          "frying pan"
+        ],
+        "temperature_c": null,
+        "notes": "Brown the kofte on all sides in a hot pan with oil.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 5,
+        "latest_end_min": 13
+      },
+      {
+        "id": "step-4",
+        "raw_text": "-",
+        "label": "Cook the curry sauce",
+        "type": "cook",
+        "duration_min": 10,
+        "start_min": 13,
+        "end_min": 23,
+        "requires": [
+          "step-3"
+        ],
+        "can_overlap_with": [
+          "step-1"
+        ],
+        "equipment": [
+          "frying pan"
+        ],
+        "temperature_c": null,
+        "notes": "Sauté aromatics, add spices, coconut cream, and lime juice; simmer.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 13,
+        "latest_end_min": 23
+      },
+      {
+        "id": "step-5",
+        "raw_text": "-",
+        "label": "Wilt spinach into curry",
+        "type": "cook",
+        "duration_min": 3,
+        "start_min": 23,
+        "end_min": 26,
+        "requires": [
+          "step-4"
+        ],
+        "can_overlap_with": [],
+        "equipment": [
+          "frying pan"
+        ],
+        "temperature_c": null,
+        "notes": "Add spinach and kofte back to the sauce until spinach is wilted.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 23,
+        "latest_end_min": 26
+      },
+      {
+        "id": "step-6",
+        "raw_text": "-",
+        "label": "Plate curry and garnish",
+        "type": "finish",
+        "duration_min": 3,
+        "start_min": 26,
+        "end_min": 29,
+        "requires": [
+          "step-1",
+          "step-5"
+        ],
+        "can_overlap_with": [],
+        "equipment": [
+          "serving plates"
+        ],
+        "temperature_c": null,
+        "notes": "Serve curry over fluffy rice, drizzle with coconut lime cream, and garnish with fresh coriander.",
+        "is_critical": true,
+        "slack_min": 0,
+        "latest_start_min": 26,
+        "latest_end_min": 29
+      }
+    ],
+    "total_time_min": 29,
+    "active_time_min": 19
+  },
+  {
     "id": "lahmacun-flatbread-with-meaty-spiced-tofu-crumble-tomato-cucumber-sumac-pickled-onion-garlic-yoghurt",
     "title": "Lahmacun Flatbread With Meaty Spiced Tofu Crumble, Tomato, Cucumber, Sumac Pickled Onion & Garlic Yoghurt",
     "source_url": "https://planthood.co.uk/products/lahmacun-flatbread-with-meaty-spiced-tofu-crumble-tomato-cucumber-sumac-pickled-onion-garlic-yoghurt",
@@ -17907,6 +18418,48 @@
     "active_time_min": 0
   },
   {
+    "id": "momo-organic-passion-fruit-kombucha-330ml",
+    "title": "Momo Organic Passion Fruit Kombucha 330ml",
+    "source_url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 20.0,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": 3.2,
+      "fibre_g": 1.0,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
+    "id": "momo-organic-passion-fruit-kombucha-330ml-copy",
+    "title": "Momo Organic Green Mandarin Kombucha 330ml",
+    "source_url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml-copy",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 20.0,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": 3.2,
+      "fibre_g": 1.0,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "momo-organic-raspberry-hibiscus-kombucha-330ml",
     "title": "Momo Organic Raspberry & Hibiscus Kombucha 330ml",
     "source_url": "https://planthood.co.uk/products/momo-organic-raspberry-hibiscus-kombucha-330ml",
@@ -17942,6 +18495,27 @@
       "carbs_g": null,
       "fibre_g": null,
       "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
+    "id": "moussaka-pasta-bake-with-a-rich-lentil-ragu-ditalini-pasta-tender-aubergine-creamy-cashew-bechamel",
+    "title": "Moussaka Pasta Bake With A Rich Lentil Ragu, Ditalini Pasta, Tender Aubergine & Creamy Cashew Bechamel",
+    "source_url": "https://planthood.co.uk/products/moussaka-pasta-bake-with-a-rich-lentil-ragu-ditalini-pasta-tender-aubergine-creamy-cashew-bechamel",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 670.0,
+      "protein_g": 31.6,
+      "fat_g": 19.1,
+      "carbs_g": 82.9,
+      "fibre_g": 17.9,
+      "salt_g": 2.64
     },
     "schema_version": 1,
     "steps": [],
@@ -22662,6 +23236,27 @@
     "active_time_min": 17
   },
   {
+    "id": "saag-aloo-shepherds-pie-with-curry-spiced-borlotti-bean-ragu-topped-with-a-crispy-cauliflower-potato-spinach-topping",
+    "title": "Saag Aloo Shepherd's Pie With Curry Spiced Borlotti Bean Ragu Topped With A Crispy Cauliflower, Potato & Spinach Topping",
+    "source_url": "https://planthood.co.uk/products/saag-aloo-shepherds-pie-with-curry-spiced-borlotti-bean-ragu-topped-with-a-crispy-cauliflower-potato-spinach-topping",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 417.0,
+      "protein_g": 18.6,
+      "fat_g": 2.9,
+      "carbs_g": 70.4,
+      "fibre_g": 17.3,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
     "id": "sardinian-longevity-minestrone",
     "title": "Sardinian Longevity Minestrone With Fregola, Organic Mixed Beans, Cavolo Nero & Salsa Verde Dressing",
     "source_url": "https://planthood.co.uk/products/sardinian-longevity-minestrone",
@@ -24926,9 +25521,9 @@
     "active_time_min": 23
   },
   {
-    "id": "souvlaki-style-tofu-wrap-with-creamy-garlic-tzaziki-ezme-chilli-sauce-sumac-cabbage-onion-pickle-fresh-salad-in-soft-flatbread",
-    "title": "Souvlaki Style Tofu Wrap With Creamy Garlic Tzaziki, Ezme Chilli Sauce, Sumac Cabbage Onion Pickle & Fresh Salad In Soft Flatbread",
-    "source_url": "https://planthood.co.uk/products/souvlaki-style-tofu-wrap-with-creamy-garlic-tzaziki-ezme-chilli-sauce-sumac-cabbage-onion-pickle-fresh-salad-in-soft-flatbread",
+    "id": "souvlaki-style-tofu-wrap-with-creamy-garlic-tzatziki-ezme-chilli-sauce-sumac-cabbage-onion-pickle-fresh-salad-in-soft-flatbread",
+    "title": "Souvlaki Style Tofu Wrap With Creamy Garlic Tzatziki, Ezme Chilli Sauce, Sumac Cabbage Onion Pickle & Fresh Salad In Soft Flatbread",
+    "source_url": "https://planthood.co.uk/products/souvlaki-style-tofu-wrap-with-creamy-garlic-tzatziki-ezme-chilli-sauce-sumac-cabbage-onion-pickle-fresh-salad-in-soft-flatbread",
     "week_label": null,
     "weeks": [],
     "category": null,
@@ -24946,23 +25541,20 @@
       {
         "id": "step-1",
         "raw_text": "-",
-        "label": "Prep and marinate the tofu",
+        "label": "Prep tofu and pickle ingredients",
         "type": "prep",
         "duration_min": 10,
         "start_min": 0,
         "end_min": 10,
         "requires": [],
-        "can_overlap_with": [
-          "step-2",
-          "step-3"
-        ],
+        "can_overlap_with": [],
         "equipment": [
-          "cutting board",
           "knife",
+          "cutting board",
           "mixing bowl"
         ],
         "temperature_c": null,
-        "notes": "Press the tofu to remove excess moisture before slicing and tossing with souvlaki spices and oil.",
+        "notes": "Press the tofu to remove excess moisture, then cube it. Thinly slice the cabbage and onion for the pickle.",
         "is_critical": true,
         "slack_min": 0,
         "latest_start_min": 0,
@@ -24971,7 +25563,31 @@
       {
         "id": "step-2",
         "raw_text": "-",
-        "label": "Prepare sumac cabbage onion pickle",
+        "label": "Make sumac pickle and tzatziki",
+        "type": "prep",
+        "duration_min": 8,
+        "start_min": 10,
+        "end_min": 18,
+        "requires": [
+          "step-1"
+        ],
+        "can_overlap_with": [],
+        "equipment": [
+          "mixing bowls",
+          "grater",
+          "spoon"
+        ],
+        "temperature_c": null,
+        "notes": "Toss cabbage and onion with sumac and lemon juice. Grate cucumber, squeeze out water, and mix with garlic and yogurt.",
+        "is_critical": false,
+        "slack_min": 4,
+        "latest_start_min": 14,
+        "latest_end_min": 22
+      },
+      {
+        "id": "step-3",
+        "raw_text": "-",
+        "label": "Prepare ezme sauce and salad",
         "type": "prep",
         "duration_min": 8,
         "start_min": 0,
@@ -24979,105 +25595,78 @@
         "requires": [],
         "can_overlap_with": [
           "step-1",
-          "step-3"
-        ],
-        "equipment": [
-          "cutting board",
-          "knife",
-          "mixing bowl"
-        ],
-        "temperature_c": null,
-        "notes": "Massage the shredded cabbage and sliced onion with sumac, lemon juice, and salt to quick-pickle.",
-        "is_critical": false,
-        "slack_min": 10,
-        "latest_start_min": 10,
-        "latest_end_min": 18
-      },
-      {
-        "id": "step-3",
-        "raw_text": "-",
-        "label": "Make tzatziki and ezme sauces",
-        "type": "prep",
-        "duration_min": 10,
-        "start_min": 0,
-        "end_min": 10,
-        "requires": [],
-        "can_overlap_with": [
-          "step-1",
           "step-2"
         ],
         "equipment": [
-          "grater",
-          "cutting board",
           "knife",
-          "small bowls"
+          "cutting board",
+          "small bowl"
         ],
         "temperature_c": null,
-        "notes": "Squeeze excess water from grated cucumber for the tzatziki, and finely chop tomatoes and peppers for the ezme.",
+        "notes": "Finely mince tomatoes, peppers, herbs, and spices for the ezme chilli sauce. Chop fresh salad greens.",
         "is_critical": false,
-        "slack_min": 8,
-        "latest_start_min": 8,
-        "latest_end_min": 18
+        "slack_min": 14,
+        "latest_start_min": 14,
+        "latest_end_min": 22
       },
       {
         "id": "step-4",
         "raw_text": "-",
-        "label": "Cook the marinated tofu",
+        "label": "Cook souvlaki tofu",
         "type": "cook",
-        "duration_min": 8,
+        "duration_min": 12,
         "start_min": 10,
-        "end_min": 18,
+        "end_min": 22,
         "requires": [
           "step-1"
         ],
         "can_overlap_with": [
           "step-2",
-          "step-3",
-          "step-5"
+          "step-3"
         ],
         "equipment": [
           "frying pan",
-          "spatula",
-          "stove"
+          "spatula"
         ],
         "temperature_c": null,
-        "notes": "Fry the tofu over medium-high heat until golden brown and crispy on all sides.",
+        "notes": "Fry the tofu cubes with souvlaki seasoning in a hot pan until golden brown and crispy on all sides.",
         "is_critical": true,
         "slack_min": 0,
         "latest_start_min": 10,
-        "latest_end_min": 18
+        "latest_end_min": 22
       },
       {
         "id": "step-5",
         "raw_text": "-",
-        "label": "Warm the soft flatbreads",
+        "label": "Warm the flatbreads",
         "type": "cook",
-        "duration_min": 2,
+        "duration_min": 3,
         "start_min": 0,
-        "end_min": 2,
+        "end_min": 3,
         "requires": [],
         "can_overlap_with": [
+          "step-2",
+          "step-3",
           "step-4"
         ],
         "equipment": [
-          "frying pan",
-          "tongs"
+          "clean frying pan"
         ],
         "temperature_c": null,
-        "notes": "Warm briefly in a dry pan and keep covered under a clean tea towel to stay soft.",
+        "notes": "Warm each flatbread briefly in a dry pan to make them soft and pliable for wrapping.",
         "is_critical": false,
-        "slack_min": 16,
-        "latest_start_min": 16,
-        "latest_end_min": 18
+        "slack_min": 19,
+        "latest_start_min": 19,
+        "latest_end_min": 22
       },
       {
         "id": "step-6",
         "raw_text": "-",
-        "label": "Assemble the souvlaki tofu wraps",
+        "label": "Assemble and serve wraps",
         "type": "finish",
         "duration_min": 5,
-        "start_min": 18,
-        "end_min": 23,
+        "start_min": 22,
+        "end_min": 27,
         "requires": [
           "step-2",
           "step-3",
@@ -25086,18 +25675,39 @@
         ],
         "can_overlap_with": [],
         "equipment": [
-          "serving plates"
+          "serving plate"
         ],
         "temperature_c": null,
-        "notes": "Spread tzatziki and ezme on flatbreads, layer with pickle, fresh salad, and warm tofu, then wrap tightly.",
+        "notes": "Spread tzatziki and ezme on flatbreads, layer with salad, cooked tofu, and sumac pickle, then roll tightly.",
         "is_critical": true,
         "slack_min": 0,
-        "latest_start_min": 18,
-        "latest_end_min": 23
+        "latest_start_min": 22,
+        "latest_end_min": 27
       }
     ],
-    "total_time_min": 23,
-    "active_time_min": 15
+    "total_time_min": 27,
+    "active_time_min": 27
+  },
+  {
+    "id": "spiced-apple-crumble-oat-pot",
+    "title": "Spiced Apple Crumble Oat Pot",
+    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": null,
+      "fibre_g": null,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
   },
   {
     "id": "spiced-aubergine-saffron-yoghurt",
@@ -26232,6 +26842,48 @@
     ],
     "total_time_min": 54,
     "active_time_min": 13
+  },
+  {
+    "id": "squash-hot-honey-tart-with-miso-bechamel-basil-sage-pesto-toasted-walnuts-fresh-rocket",
+    "title": "Squash & Hot 'Honey' Puff Pastry Tart With Miso Bechamel, Basil & Sage Pesto, Toasted Walnuts & Fresh Rocket",
+    "source_url": "https://planthood.co.uk/products/squash-hot-honey-tart-with-miso-bechamel-basil-sage-pesto-toasted-walnuts-fresh-rocket",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 878.0,
+      "protein_g": 21.7,
+      "fat_g": 50.0,
+      "carbs_g": 75.1,
+      "fibre_g": 13.3,
+      "salt_g": 3.0
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
+  },
+  {
+    "id": "squash-mac-cheese",
+    "title": "Butternut Squash Mac & Cheese With Cavolo Nero, Topped With Crispy Sage & A Cheesy Garlic Cashew Pangrattato",
+    "source_url": "https://planthood.co.uk/products/squash-mac-cheese",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 627.0,
+      "protein_g": 29.3,
+      "fat_g": 16.3,
+      "carbs_g": 84.1,
+      "fibre_g": 11.2,
+      "salt_g": 2.0
+    },
+    "schema_version": 1,
+    "steps": [],
+    "total_time_min": 0,
+    "active_time_min": 0
   },
   {
     "id": "sri-lankan-daal-with-crispy-courgette-corn-fritters-date-tamarind-chutney-organic-soy-yoghurt",
