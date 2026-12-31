@@ -15069,6 +15069,28 @@
     "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
   },
   {
+    "id": "momo-organic-passion-fruit-kombucha-330ml-copy",
+    "title": "Momo Organic Green Mandarin Kombucha 330ml",
+    "source_url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml-copy",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": 20.0,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": 3.2,
+      "fibre_g": 1.0,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
+  },
+  {
     "id": "momo-organic-raspberry-hibiscus-kombucha-330ml",
     "title": "Momo Organic Raspberry & Hibiscus Kombucha 330ml",
     "source_url": "https://planthood.co.uk/products/momo-organic-raspberry-hibiscus-kombucha-330ml",
@@ -20999,6 +21021,28 @@
     "cookable": true,
     "provenance": "llm",
     "source_hash": "55480cb672c75b44f6fe3fec87c56d92bfbfe3010e0c872a254781ffe53ab432"
+  },
+  {
+    "id": "spiced-apple-crumble-oat-pot",
+    "title": "Spiced Apple Crumble Oat Pot",
+    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "nutrition": {
+      "calories": null,
+      "protein_g": null,
+      "fat_g": null,
+      "carbs_g": null,
+      "fibre_g": null,
+      "salt_g": null
+    },
+    "schema_version": 1,
+    "steps": [],
+    "cookable": false,
+    "provenance": "none",
+    "source_hash": "0dd34f9d4fa4bc9fa97f34555bb7e9f06262d5bf092ae67b8c1fbe3e570d3b69"
   },
   {
     "id": "spiced-aubergine-saffron-yoghurt",

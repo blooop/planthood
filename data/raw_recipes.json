@@ -3151,6 +3151,21 @@
     }
   },
   {
+    "id": "momo-organic-passion-fruit-kombucha-330ml-copy",
+    "title": "Momo Organic Green Mandarin Kombucha 330ml",
+    "source_url": "https://planthood.co.uk/products/momo-organic-passion-fruit-kombucha-330ml-copy",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "method": "Momo Organic Green Mandarin Kombucha 330ml Refreshingly bright with a sweet tropical burst. Tangy but sweet, with a clean tropical lift. Passion fruit's bright, tropical sweetness balances perfectly with Momo's raw kombucha's distinctive acidity and tang. Cooking Mode:\nCooking instructions What’s in your box Nutritional info All nutritional values are based on a per person scale. Calories 20kcal Total fat <0.1g Saturated fat <0.1g Salt <0.1g Total carbohydrate 3.2g Total sugar 3.1g Fibre 1.0g Protein <0.1g Ingredients / Allergens Filtered water, kombucha culture, organic cane sugar, organic passion fruit juice (1.5%), organic tea, organic elderflower",
+    "nutrition": {
+      "calories": 20.0,
+      "carbs_g": 3.2,
+      "fibre_g": 1.0
+    }
+  },
+  {
     "id": "momo-organic-raspberry-hibiscus-kombucha-330ml",
     "title": "Momo Organic Raspberry & Hibiscus Kombucha 330ml",
     "source_url": "https://planthood.co.uk/products/momo-organic-raspberry-hibiscus-kombucha-330ml",
@@ -4419,6 +4434,17 @@
       "fibre_g": 6.0,
       "salt_g": 1.5
     }
+  },
+  {
+    "id": "spiced-apple-crumble-oat-pot",
+    "title": "Spiced Apple Crumble Oat Pot",
+    "source_url": "https://planthood.co.uk/products/spiced-apple-crumble-oat-pot",
+    "week_label": null,
+    "weeks": [],
+    "category": null,
+    "ingredients": [],
+    "method": "Spiced Apple Crumble Oat Pot The perfect on-the-go breakfast or wholesome dessert. Creamy overnight oats infused with warming cinnamon, ginger and cardamom, layered with naturally sweet apple and topped with our crunchy homemade nut and seed granola. Made with all-natural plant-based ingredients, no refined sugar and packed with fibre, healthy fats and goodness. Cooking Mode:\nCooking instructions What’s in your box Nutritional info All nutritional values are based on a per person scale. Calories Total fat Saturated fat Salt Total carbohydrate Total sugar Fibre Protein Ingredients / Allergens Raw organic agave nectar, almond butter ( almonds (99.6%), sea salt) [ almonds ], vanilla extract (vanilla pods, glycerine (palm free), water), coconut oil, white miso (water, soybeans , rice, salt) [ soy ], cinnamon, water, oats , almonds [ almonds ], pumpkin seeds, linseed, sunflower seeds, extra virgin olive oil, cardamom powder, sea salt, pecan nuts [ pecan nuts ], walnuts [ walnuts ], soy milk ( soybeans ) [ soy ], coconut yoghurt (coconut milk, coconut water, corn starch, corn fibre, potato starch, fruit pectin, vegan cultures), chia seeds, apple juice, fresh lemon juice, ginger powder. For allergens, please see ingredients in bold. Please be advised that we handle the following allergens in our kitchen: CELERY, SOYA, GLUTEN, NUTS, PEANUTS, MUSTARD, SESAME SEEDS, SULPHITES.",
+    "nutrition": {}
   },
   {
     "id": "spiced-aubergine-saffron-yoghurt",
