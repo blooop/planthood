@@ -49,9 +49,9 @@ planthood = { path = ".", editable = true }
 test = [
   "pytest-cov>=4.1,<=7.1.0",
   "pytest>=7.4,<=9.2.0",
-  "hypothesis>=6.104.2,<=6.170.23",
-  "ruff>=0.5.0,<=0.17.6",
-  "coverage>=7.5.4,<=7.17.5",
+  "hypothesis>=6.104.2,<=6.179.0",
+  "ruff>=0.5.0,<=0.17.8",
+  "coverage>=7.5.4,<=7.18.1",
   "pre-commit<=4.7.0",
 ]
 
