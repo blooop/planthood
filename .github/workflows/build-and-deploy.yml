@@ -30,13 +30,12 @@ jobs:
     env:
       # Configure via repo settings: set variable LLM_PROVIDER (default gemini) and the
       # matching API-key secret. Only the secret for the chosen provider needs to be set.
+      # The API-key secrets are set on the enrich step only, so that no other step
+      # (npm ci, the site build, third-party actions) can read them.
       LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
       # Pace LLM calls under the provider's per-minute limit (Gemini free tier ~5 RPM).
       ENRICH_MIN_INTERVAL_SEC: ${{ vars.ENRICH_MIN_INTERVAL_SEC || '13' }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
 
     steps:
       - name: Checkout repository
@@ -84,6 +83,10 @@ jobs:
         if: github.event_name != 'push'
         run: python -m planthood.cli enrich --limit ${{ vars.DAILY_ENRICH_LIMIT || 0 }}
         continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
 
       - name: Schedule timelines
         if: github.event_name != 'push'
